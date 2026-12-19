@@ -1,1 +1,431 @@
-<!DOCTYPE html> <html lang="pt-BR"> <head>   <meta charset="UTF-8" />   <meta name="viewport" content="width=device-width, initial-scale=1.0" />   <title>Caio Melo — Currículo para Namorado</title>    <!-- Meta Tags Open Graph para prévia elegante na DM do Instagram -->   <meta name="description" content="Candidatura oficial à vaga de Namorado (começando pelo primeiro date). Disponibilidade imediata para entrevista presencial." />   <meta property="og:type" content="website" />   <meta property="og:title" content="Caio Melo — Candidatura à vaga de Namorado" />   <meta property="og:description" content="24 anos, Ciência da Computação, faço hambúrguer artesanal e tenho paciência pra tirar 45 fotos. Clique pra avaliar o candidato." />   <meta property="og:locale" content="pt_BR" />   <meta name="theme-color" content="#9F2B48" />    <!-- Fontes editoriais: Playfair Display + Plus Jakarta Sans -->   <link rel="preconnect" href="https://fonts.googleapis.com" />   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />    <!-- Tailwind CSS -->   <script src="https://cdn.tailwindcss.com"></script>   <script>     tailwind.config = {       theme: {         extend: {           fontFamily: {             serif: ['"Playfair Display"', 'Georgia', 'serif'],             sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],           },           colors: {             paper: '#FAF9F6',             ink: '#1F1D1A',             muted: '#66615B',             wine: {               DEFAULT: '#9F2B48',               dark: '#832039',               soft: '#FDF2F4',               border: '#F3D5DC',             },             sage: {               DEFAULT: '#3A7D5C',               soft: '#EBF5EF',               border: '#CBE6D6',             },           },         },       },     };   </script>    <style>     html {       scroll-behavior: smooth;       -webkit-font-smoothing: antialiased;     }      body {       background-color: #FAF9F6;       color: #1F1D1A;       overflow-x: hidden;     }      @keyframes softPulse {       0%, 100% {         transform: scale(1);         opacity: 1;       }       50% {         transform: scale(1.45);         opacity: 0.45;       }     }      .dot-pulse {       animation: softPulse 2.2s cubic-bezier(0.4, 0, 0.6, 1) infinite;     }      .lang-bar-fill {       transition: width 1.1s cubic-bezier(0.22, 1, 0.36, 1);     }      @keyframes modalIn {       from {         opacity: 0;         transform: translateY(14px) scale(0.97);       }       to {         opacity: 1;         transform: translateY(0) scale(1);       }     }      .modal-animate {       animation: modalIn 0.32s cubic-bezier(0.16, 1, 0.3, 1) forwards;     }      @keyframes emojiPop {       0% {         transform: scale(0.85);       }       50% {         transform: scale(1.12);       }       100% {         transform: scale(1);       }     }      .emoji-pop {       animation: emojiPop 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);     }   </style> </head> <body class="font-sans text-ink selection:bg-wine-soft selection:text-wine min-h-screen py-5 px-3 sm:py-12 sm:px-6">    <!-- Canvas de confetes em JS puro -->   <canvas id="confetti-canvas" class="fixed inset-0 pointer-events-none z-50 w-full h-full"></canvas>    <!-- Container Principal do Currículo -->   <main class="max-w-3xl mx-auto bg-white rounded-3xl border border-stone-200/80 shadow-[0_12px_40px_-15px_rgba(31,29,26,0.08)] overflow-hidden">      <!-- Detalhe superior editorial em vinho -->     <div class="h-1.5 w-full bg-gradient-to-r from-wine via-[#B8435F] to-wine"></div>      <div class="p-5 sm:p-10 md:p-12 space-y-9 sm:space-y-12">        <!-- 1. CABEÇALHO -->       <header class="border-b border-stone-200/80 pb-7 sm:pb-10">         <!-- Badge de status -->         <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-sage-soft border border-sage-border text-sage text-xs sm:text-sm font-medium mb-5">           <span class="relative flex h-2.5 w-2.5">             <span class="dot-pulse absolute inline-flex h-full w-full rounded-full bg-sage"></span>             <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-sage"></span>           </span>           Disponível para entrevista presencial         </div>          <h1 class="font-serif text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-ink leading-tight">           CAIO MELO         </h1>          <p class="mt-2.5 text-lg sm:text-xl font-medium text-wine leading-snug">           Candidato à vaga de: Namorado <span class="text-muted font-normal">(Começando pelo primeiro date)</span>         </p>          <div class="mt-4 flex items-start sm:items-center gap-2 text-sm sm:text-base text-muted">           <svg class="w-4 h-4 sm:w-5 sm:h-5 text-wine shrink-0 mt-0.5 sm:mt-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">             <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>             <circle cx="12" cy="10" r="3"/>           </svg>           <span>Niterói, RJ — Disponível pra ir onde você estiver e pra viajar no fim de semana</span>         </div>       </header>        <!-- 2. OBJETIVO & SOBRE MIM -->       <section class="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-7">         <!-- Objetivo -->         <div class="rounded-2xl bg-paper/80 border border-stone-200/70 p-5 sm:p-6">           <div class="flex items-center gap-2.5 mb-3">             <span class="inline-flex items-center justify-center w-8 h-8 rounded-xl bg-wine-soft text-wine">               <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">                 <circle cx="12" cy="12" r="10"/>                 <circle cx="12" cy="12" r="6"/>                 <circle cx="12" cy="12" r="2"/>               </svg>             </span>             <h2 class="font-serif text-xl font-semibold text-ink">Objetivo</h2>           </div>           <p class="text-sm sm:text-[15px] leading-relaxed text-stone-700">             Conquistar a vaga, começando por uma entrevista presencial — vulgo sairmos juntos — pra você ver ao vivo se eu passo no teste.           </p>         </div>          <!-- Sobre mim -->         <div class="rounded-2xl bg-paper/80 border border-stone-200/70 p-5 sm:p-6">           <div class="flex items-center gap-2.5 mb-3">             <span class="inline-flex items-center justify-center w-8 h-8 rounded-xl bg-wine-soft text-wine">               <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">                 <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/>                 <circle cx="12" cy="7" r="4"/>               </svg>             </span>             <h2 class="font-serif text-xl font-semibold text-ink">Sobre mim</h2>           </div>           <p class="text-sm sm:text-[15px] leading-relaxed text-stone-700">             24 anos, bem-humorado, boa companhia pra qualquer programa e com a rara habilidade de decidir onde a gente vai comer sem ficar no "tanto faz". Curto uma boa conversa, mando bem na cozinha e não sou de fazer joguinho.           </p>         </div>       </section>        <!-- 3. O QUE EU SEI FAZER -->       <section>         <div class="flex items-center justify-between mb-5">           <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-ink">O que eu sei fazer</h2>           <span class="text-xs uppercase tracking-widest text-muted font-medium hidden sm:inline">Competências</span>         </div>          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">           <!-- Cozinha & Churrasco -->           <article class="group rounded-2xl border border-stone-200/80 bg-white p-5 transition-all duration-300 hover:border-wine-border hover:shadow-md hover:-translate-y-0.5">             <div class="w-10 h-10 rounded-xl bg-wine-soft text-wine flex items-center justify-center mb-4 transition-transform duration-300 group-hover:scale-105">               <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">                 <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/>               </svg>             </div>             <h3 class="font-semibold text-base text-ink mb-1.5">Cozinha &amp; Churrasco</h3>             <p class="text-sm leading-relaxed text-muted">               Faço hambúrguer artesanal do zero, pão de alho caseiro e garanto o churrasco no ponto certo.             </p>           </article>            <!-- Programação & Desenrolo Geral -->           <article class="group rounded-2xl border border-stone-200/80 bg-white p-5 transition-all duration-300 hover:border-wine-border hover:shadow-md hover:-translate-y-0.5">             <div class="w-10 h-10 rounded-xl bg-wine-soft text-wine flex items-center justify-center mb-4 transition-transform duration-300 group-hover:scale-105">               <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">                 <polyline points="16 18 22 12 16 6"/>                 <polyline points="8 6 2 12 8 18"/>               </svg>             </div>             <h3 class="font-semibold text-base text-ink mb-1.5">Programação &amp; Desenrolo Geral</h3>             <p class="text-sm leading-relaxed text-muted">               Faço Ciência da Computação e programo (nada de "menino da TI"), mas a verdade é que se me der 10 minutos de vídeo no YouTube eu aprendo a fazer ou consertar praticamente qualquer coisa.             </p>           </article>            <!-- Escolher o rolê -->           <article class="group rounded-2xl border border-stone-200/80 bg-white p-5 transition-all duration-300 hover:border-wine-border hover:shadow-md hover:-translate-y-0.5">             <div class="w-10 h-10 rounded-xl bg-wine-soft text-wine flex items-center justify-center mb-4 transition-transform duration-300 group-hover:scale-105">               <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">                 <circle cx="12" cy="12" r="10"/>                 <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>               </svg>             </div>             <h3 class="font-semibold text-base text-ink mb-1.5">Escolher o rolê</h3>             <p class="text-sm leading-relaxed text-muted">               Sempre tenho uma ideia boa de lugar pra ir — e um plano B se chover.             </p>           </article>            <!-- Fotógrafo nas horas vagas -->           <article class="group rounded-2xl border border-stone-200/80 bg-white p-5 transition-all duration-300 hover:border-wine-border hover:shadow-md hover:-translate-y-0.5">             <div class="w-10 h-10 rounded-xl bg-wine-soft text-wine flex items-center justify-center mb-4 transition-transform duration-300 group-hover:scale-105">               <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">                 <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/>                 <circle cx="12" cy="13" r="3"/>               </svg>             </div>             <h3 class="font-semibold text-base text-ink mb-1.5">Fotógrafo nas horas vagas</h3>             <p class="text-sm leading-relaxed text-muted">               Não sou muito bom em tirar foto, mas tenho paciência pra tirar 45 fotos se tu precisar.             </p>           </article>         </div>       </section>        <!-- 4. COMO EU SOU NO DIA A DIA -->       <section>         <div class="flex items-center justify-between mb-5">           <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-ink">Como eu sou no dia a dia</h2>           <span class="text-xs uppercase tracking-widest text-muted font-medium hidden sm:inline">Perfil</span>         </div>          <ul class="divide-y divide-stone-200/70 border-y border-stone-200/70">           <li class="py-4 sm:py-5 flex items-start gap-4">             <span class="mt-0.5 inline-flex items-center justify-center w-9 h-9 rounded-full bg-paper border border-stone-200 text-wine shrink-0">               <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">                 <path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/>               </svg>             </span>             <div>               <h3 class="font-semibold text-ink text-sm sm:text-base">Bom de ouvido</h3>               <p class="text-sm text-muted leading-relaxed mt-0.5">                 Presto atenção nos detalhes e decoro o nome de todo mundo envolvido nas suas fofocas.               </p>             </div>           </li>            <li class="py-4 sm:py-5 flex items-start gap-4">             <span class="mt-0.5 inline-flex items-center justify-center w-9 h-9 rounded-full bg-paper border border-stone-200 text-wine shrink-0">               <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">                 <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/>               </svg>             </span>             <div>               <h3 class="font-semibold text-ink text-sm sm:text-base">Parceiro pra qualquer clima</h3>               <p class="text-sm text-muted leading-relaxed mt-0.5">                 Topo tanto um barzinho, show ou jantar mais arrumado quanto ficar em casa de boa vendo série e comendo bem.               </p>             </div>           </li>            <li class="py-4 sm:py-5 flex items-start gap-4">             <span class="mt-0.5 inline-flex items-center justify-center w-9 h-9 rounded-full bg-paper border border-stone-200 text-wine shrink-0">               <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">                 <circle cx="12" cy="12" r="10"/>                 <path d="M8 14s1.5 2 4 2 4-2 4-2"/>                 <line x1="9" x2="9.01" y1="9" y2="9"/>                 <line x1="15" x2="15.01" y1="9" y2="9"/>               </svg>             </span>             <div>               <h3 class="font-semibold text-ink text-sm sm:text-base">Bom humor</h3>               <p class="text-sm text-muted leading-relaxed mt-0.5">                 Especialista em melhorar dia ruim e garantir que o assunto não morra.               </p>             </div>           </li>            <li class="py-4 sm:py-5 flex items-start gap-4">             <span class="mt-0.5 inline-flex items-center justify-center w-9 h-9 rounded-full bg-paper border border-stone-200 text-wine shrink-0">               <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">                 <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/>               </svg>             </span>             <div>               <h3 class="font-semibold text-ink text-sm sm:text-base">Sem enrolação</h3>               <p class="text-sm text-muted leading-relaxed mt-0.5">                 Respondo direito, não dou sumiço e falo o que penso.               </p>             </div>           </li>         </ul>       </section>        <!-- 5. IDIOMAS -->       <section id="idiomas-section">         <div class="flex items-center justify-between mb-5">           <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-ink">Idiomas</h2>           <span class="text-xs uppercase tracking-widest text-muted font-medium hidden sm:inline">Comunicação</span>         </div>          <div class="space-y-5 bg-paper/70 rounded-2xl border border-stone-200/70 p-5 sm:p-6">           <!-- Português -->           <div>             <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">               <span class="font-semibold text-sm sm:text-base text-ink">Português</span>               <span class="text-xs sm:text-sm text-muted">Nativo <strong class="text-wine ml-1">100%</strong></span>             </div>             <div class="h-2 w-full bg-stone-200/80 rounded-full overflow-hidden">               <div class="lang-bar-fill h-full bg-wine rounded-full" style="width: 0%;" data-target="100%"></div>             </div>           </div>            <!-- Flerte leve e sarcasmo -->           <div>             <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">               <span class="font-semibold text-sm sm:text-base text-ink">Flerte leve e sarcasmo</span>               <span class="text-xs sm:text-sm text-muted">Fluente <strong class="text-wine ml-1">95%</strong></span>             </div>             <div class="h-2 w-full bg-stone-200/80 rounded-full overflow-hidden">               <div class="lang-bar-fill h-full bg-wine rounded-full" style="width: 0%;" data-target="95%"></div>             </div>           </div>            <!-- Entender "não é nada, não" -->           <div>             <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">               <span class="font-semibold text-sm sm:text-base text-ink">Entender "não é nada, não"</span>               <span class="text-xs sm:text-sm text-muted">Intermediário, me esforçando pro avançado <strong class="text-wine ml-1">60%</strong></span>             </div>             <div class="h-2 w-full bg-stone-200/80 rounded-full overflow-hidden">               <div class="lang-bar-fill h-full bg-[#C5637A] rounded-full" style="width: 0%;" data-target="60%"></div>             </div>           </div>         </div>       </section>        <!-- 6. REFERÊNCIAS -->       <section>         <div class="flex items-center justify-between mb-5">           <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-ink">Referências</h2>           <span class="text-xs uppercase tracking-widest text-muted font-medium hidden sm:inline">Depoimentos</span>         </div>          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">           <!-- Minha mãe -->           <blockquote class="rounded-2xl border border-stone-200/80 bg-paper/60 p-5 sm:p-6 flex flex-col justify-between">             <div>               <div class="flex items-center gap-1 text-amber-500 mb-3" aria-label="5 de 5 estrelas">                 <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>                 <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>                 <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>                 <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>                 <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>               </div>               <p class="font-serif italic text-lg text-ink leading-snug">                 "Menino de ouro, educado e bonito"               </p>             </div>             <footer class="mt-4 pt-3 border-t border-stone-200/70">               <p class="text-sm font-semibold text-ink">Minha mãe</p>               <p class="text-xs text-muted italic">talvez um pouco suspeita pra falar</p>             </footer>           </blockquote>            <!-- Meus amigos -->           <blockquote class="rounded-2xl border border-stone-200/80 bg-paper/60 p-5 sm:p-6 flex flex-col justify-between">             <div>               <div class="flex items-center gap-1 text-amber-500 mb-3" aria-label="5 de 5 estrelas">                 <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>                 <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>                 <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>                 <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>                 <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>               </div>               <p class="font-serif italic text-lg text-ink leading-snug">                 "O cara certo pra chamar pra comandar a churrasqueira"               </p>             </div>             <footer class="mt-4 pt-3 border-t border-stone-200/70">               <p class="text-sm font-semibold text-ink">Meus amigos</p>               <p class="text-xs text-muted">Avaliação verificada</p>             </footer>           </blockquote>         </div>       </section>        <!-- 7. DISPONIBILIDADE & DECISÃO FINAL -->       <section class="rounded-3xl bg-wine-soft/60 border border-wine-border/80 p-6 sm:p-8 text-center">         <span class="inline-block text-xs uppercase tracking-widest font-semibold text-wine mb-2">           Disponibilidade         </span>         <h2 class="font-serif text-2xl sm:text-3xl font-bold text-ink">           E aí, passo pra próxima fase?         </h2>         <p class="mt-2.5 text-sm sm:text-base text-stone-700 max-w-lg mx-auto leading-relaxed">           Imediata pra entrevista presencial. Só escolher o dia que eu resolvo o resto.         </p>          <!-- Arena dos botões interativos -->         <div id="rh-arena" class="relative mt-7 flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4">           <!-- Botão Principal -->           <button             id="btn-approve"             type="button"             class="z-10 inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-2xl bg-wine text-white font-semibold text-sm sm:text-base shadow-md shadow-wine/20 hover:bg-wine-dark active:scale-[0.98] transition-all cursor-pointer w-full sm:w-auto"           >             <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">               <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>               <polyline points="22 4 12 14.01 9 11.01"/>             </svg>             Aprovar candidato           </button>            <!-- Botão de Recusa (abre modal chorando) -->           <button             id="btn-reject"             type="button"             class="inline-flex items-center justify-center px-6 py-3.5 rounded-2xl bg-white border border-stone-300 text-muted font-medium text-sm hover:border-stone-400 hover:text-ink active:scale-[0.98] transition-all cursor-pointer w-full sm:w-auto"           >             Recusar o candidato           </button>         </div>       </section>      </div>      <!-- Rodapé discreto -->     <footer class="bg-paper/80 border-t border-stone-200/70 px-6 py-4 text-center text-xs text-muted">       Currículo oficial • Caio Melo — Niterói, RJ     </footer>   </main>    <!-- 8. MODAL DE RECUSA (EMOJI CHORANDO) -->   <div     id="reject-modal"     class="fixed inset-0 z-40 hidden items-center justify-center p-4 bg-ink/45 backdrop-blur-xs"     role="dialog"     aria-modal="true"     aria-labelledby="reject-modal-title"   >     <div class="modal-animate relative w-full max-w-md bg-white rounded-3xl border border-stone-200 shadow-2xl p-6 sm:p-8 text-center">       <!-- Botão Fechar -->       <button         id="btn-close-reject"         type="button"         aria-label="Fechar janela"         class="absolute top-4 right-4 w-9 h-9 rounded-full bg-paper hover:bg-stone-200/70 text-muted flex items-center justify-center transition-colors cursor-pointer"       >         <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">           <line x1="18" y1="6" x2="6" y2="18"/>           <line x1="6" y1="6" x2="18" y2="18"/>         </svg>       </button>        <!-- Emoji Chorando -->       <div id="reject-emoji" class="text-6xl sm:text-7xl leading-none mb-4 select-none" aria-hidden="true">         😭       </div>        <!-- Pergunta -->       <h3 id="reject-modal-title" class="font-serif text-2xl sm:text-3xl font-bold text-ink">         Tem certeza?       </h3>       <p id="reject-modal-subtitle" class="text-sm sm:text-base text-muted mt-2 leading-relaxed">         Dá uma segunda chance pro candidato, prometo que vale a pena!       </p>        <!-- Ações do Modal de Recusa -->       <div class="mt-6 flex flex-col gap-3">         <button           id="btn-reconsider-approve"           type="button"           class="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-wine text-white font-semibold text-sm sm:text-base shadow-md shadow-wine/20 hover:bg-wine-dark active:scale-[0.98] transition-all cursor-pointer"         >           Pensando bem, vou aprovar         </button>          <button           id="btn-confirm-reject"           type="button"           class="w-full inline-flex items-center justify-center px-5 py-2.5 rounded-2xl bg-transparent text-muted hover:text-ink hover:bg-paper font-medium text-xs sm:text-sm transition-colors cursor-pointer"         >           Tenho certeza mesmo         </button>       </div>     </div>   </div>    <!-- 9. MODAL DE APROVAÇÃO (DM DO INSTAGRAM) -->         <span id="copy-btn-text">Copiar mensagem pra mandar na DM do Instagram</span>       </button>        <!-- Feedback visual de cópia -->       <p id="copy-feedback" class="text-center text-xs sm:text-sm font-medium text-sage mt-3 opacity-0 transition-opacity duration-300">         Copiado! Agora é só colar lá na DM       </p>     </div>   </div>    <script>     document.addEventListener('DOMContentLoaded', () => {       /* =========================================================          2. MODAL DE RECUSA (EMOJI CHORANDO + APELO BEM-HUMORADO)          ========================================================= */       const btnReject = document.getElementById('btn-reject');       const rejectModal = document.getElementById('reject-modal');       const btnCloseReject = document.getElementById('btn-close-reject');       const btnReconsiderApprove = document.getElementById('btn-reconsider-approve');       const btnConfirmReject = document.getElementById('btn-confirm-reject');       const rejectEmoji = document.getElementById('reject-emoji');       const rejectTitle = document.getElementById('reject-modal-title');       const rejectSubtitle = document.getElementById('reject-modal-subtitle');        const rejectStages = [         {           emoji: '😭',           title: 'Tem certeza?',           subtitle: 'Dá uma segunda chance pro candidato, prometo que vale a pena!',           confirmText: 'Tenho certeza mesmo',         },         {           emoji: '🥺😭',           title: 'Poxa, nem um hambúrguer artesanal?',           subtitle: 'Eu faço do zero com pão de alho caseiro e ainda escolho o rolê...',           confirmText: 'Ainda tenho certeza',         },         {           emoji: '😭😭',           title: 'Tem certeza absoluta? Eu tiro as 45 fotos!',           subtitle: 'Sem reclamar, procurando o melhor ângulo e repetindo quantas vezes precisar.',           confirmText: 'Continuo com certeza',         },         {           emoji: '🥹💔',           title: 'Última chance de mudar de ideia...',           subtitle: 'Se precisar de qualquer coisa, em 10 minutos de YouTube eu aprendo. Vai negar mesmo?',           confirmText: 'Acho que cliquei errado...',         },       ];       let rejectStageIndex = 0;        const renderRejectStage = (index) => {         const stage = rejectStages[index];         rejectEmoji.textContent = stage.emoji;         rejectTitle.textContent = stage.title;         rejectSubtitle.textContent = stage.subtitle;         btnConfirmReject.textContent = stage.confirmText;          // Reaplica micro-animação no emoji         rejectEmoji.classList.remove('emoji-pop');         void rejectEmoji.offsetWidth;         rejectEmoji.classList.add('emoji-pop');       };        const openRejectModal = () => {         rejectStageIndex = 0;         renderRejectStage(0);         rejectModal.classList.remove('hidden');         rejectModal.classList.add('flex');         document.body.style.overflow = 'hidden';       };        const closeRejectModal = () => {         rejectModal.classList.add('hidden');         rejectModal.classList.remove('flex');         document.body.style.overflow = '';       };        btnReject.addEventListener('click', openRejectModal);       btnCloseReject.addEventListener('click', closeRejectModal);       rejectModal.addEventListener('click', (e) => {         if (e.target === rejectModal) closeRejectModal();       });        btnConfirmReject.addEventListener('click', () => {         if (rejectStageIndex < rejectStages.length - 1) {           rejectStageIndex++;           renderRejectStage(rejectStageIndex);         } else {           // No último clique, volta pro apelo inicial com bom humor           rejectStageIndex = 1;           renderRejectStage(rejectStageIndex);         }       });        btnReconsiderApprove.addEventListener('click', () => {         closeRejectModal();         openModal();       });        /* =========================================================          3. CONFETES EM CANVAS JS PURO          ========================================================= */       const canvas = document.getElementById('confetti-canvas');       const ctx = canvas.getContext('2d');       let confettiParticles = [];       let animationFrameId = null;        const resizeCanvas = () => {         canvas.width = window.innerWidth;         canvas.height = window.innerHeight;       };       resizeCanvas();       window.addEventListener('resize', resizeCanvas);        const launchConfetti = () => {         const colors = ['#9F2B48', '#D4A373', '#3A7D5C', '#E6A4B4', '#F3D5DC'];         confettiParticles = [];          for (let i = 0; i < 95; i++) {           confettiParticles.push({             x: canvas.width / 2 + (Math.random() - 0.5) * 150,             y: canvas.height * 0.45,             vx: (Math.random() - 0.5) * 11,             vy: Math.random() * -11 - 4,             size: Math.random() * 6 + 4,             color: colors[Math.floor(Math.random() * colors.length)],             rotation: Math.random() * 360,             rotationSpeed: (Math.random() - 0.5) * 10,             opacity: 1,           });         }          if (animationFrameId) cancelAnimationFrame(animationFrameId);         renderConfetti();       };        const renderConfetti = () => {         ctx.clearRect(0, 0, canvas.width, canvas.height);         let activeCount = 0;          confettiParticles.forEach((p) => {           p.x += p.vx;           p.y += p.vy;           p.vy += 0.26;           p.vx *= 0.99;           p.rotation += p.rotationSpeed;           p.opacity -= 0.009;            if (p.opacity > 0 && p.y < canvas.height + 20) {             activeCount++;             ctx.save();             ctx.globalAlpha = Math.max(0, p.opacity);             ctx.translate(p.x, p.y);             ctx.rotate((p.rotation * Math.PI) / 180);             ctx.fillStyle = p.color;             ctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.6);             ctx.restore();           }         });          if (activeCount > 0) {           animationFrameId = requestAnimationFrame(renderConfetti);         } else {           ctx.clearRect(0, 0, canvas.width, canvas.height);         }       };        /* =========================================================          4. MODAL DE APROVAÇÃO & CÓPIA PARA DM DO INSTAGRAM          ========================================================= */       const btnApprove = document.getElementById('btn-approve');       const modal = document.getElementById('approval-modal');       const btnCloseModal = document.getElementById('btn-close-modal');       const dmMessage = document.getElementById('dm-message');       const btnCopyDm = document.getElementById('btn-copy-dm');       const copyBtnText = document.getElementById('copy-btn-text');       const copyFeedback = document.getElementById('copy-feedback');        const openModal = () => {         launchConfetti();         modal.classList.remove('hidden');         modal.classList.add('flex');         document.body.style.overflow = 'hidden';       };        const closeModal = () => {         modal.classList.add('hidden');         modal.classList.remove('flex');         document.body.style.overflow = '';       };        btnApprove.addEventListener('click', openModal);       btnCloseModal.addEventListener('click', closeModal);       modal.addEventListener('click', (e) => {         if (e.target === modal) closeModal();       });        btnCopyDm.addEventListener('click', () => {         const textToCopy = dmMessage.textContent.trim();         const tempTextarea = document.createElement('textarea');         tempTextarea.value = textToCopy;         tempTextarea.setAttribute('readonly', '');         tempTextarea.style.position = 'fixed';         tempTextarea.style.opacity = '0';         document.body.appendChild(tempTextarea);         tempTextarea.select();         tempTextarea.setSelectionRange(0, 99999);          try {           document.execCommand('copy');           copyBtnText.textContent = 'Copiado!';           btnCopyDm.classList.remove('bg-wine', 'hover:bg-wine-dark');           btnCopyDm.classList.add('bg-sage');           copyFeedback.classList.remove('opacity-0');            setTimeout(() => {             copyBtnText.textContent = 'Copiar mensagem pra mandar na DM do Instagram';             btnCopyDm.classList.remove('bg-sage');             btnCopyDm.classList.add('bg-wine', 'hover:bg-wine-dark');             copyFeedback.classList.add('opacity-0');           }, 3000);         } catch (err) {           copyBtnText.textContent = 'Selecione o texto acima para copiar';         } finally {           document.body.removeChild(tempTextarea);         }       });     });   </script> </body> </html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Caio Melo — Currículo para Namorado</title>
+<!-- Meta Tags Open Graph para prévia elegante na DM do Instagram -->
+<meta name="description" content="Candidatura oficial à vaga de Namorado (começando pelo primeiro date). Disponibilidade imediata para entrevista presencial." />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Caio Melo — Candidatura à vaga de Namorado" />
+<meta property="og:description" content="24 anos, Ciência da Computação, faço hambúrguer artesanal e tenho paciência pra tirar 45 fotos. Clique pra avaliar o candidato." />
+<meta property="og:locale" content="pt_BR" />
+<meta name="theme-color" content="#9F2B48" />
+<!-- Fontes editoriais: Playfair Display + Plus Jakarta Sans -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<script defer src="interactions.js"></script>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<script>     tailwind.config = {       theme: {         extend: {           fontFamily: {             serif: ['"Playfair Display"', 'Georgia', 'serif'],             sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],           },           colors: {             paper: '#FAF9F6',             ink: '#1F1D1A',             muted: '#66615B',             wine: {               DEFAULT: '#9F2B48',               dark: '#832039',               soft: '#FDF2F4',               border: '#F3D5DC',             },             sage: {               DEFAULT: '#3A7D5C',               soft: '#EBF5EF',               border: '#CBE6D6',             },           },         },       },     };   </script>
+
+<style>     html {       scroll-behavior: smooth;       -webkit-font-smoothing: antialiased;     }      body {       background-color: #FAF9F6;       color: #1F1D1A;       overflow-x: hidden;     }      @keyframes softPulse {       0%, 100% {         transform: scale(1);         opacity: 1;       }       50% {         transform: scale(1.45);         opacity: 0.45;       }     }      .dot-pulse {       animation: softPulse 2.2s cubic-bezier(0.4, 0, 0.6, 1) infinite;     }      .lang-bar-fill {       transition: width 1.1s cubic-bezier(0.22, 1, 0.36, 1);     }      @keyframes modalIn {       from {         opacity: 0;         transform: translateY(14px) scale(0.97);       }       to {         opacity: 1;         transform: translateY(0) scale(1);       }     }      .modal-animate {       animation: modalIn 0.32s cubic-bezier(0.16, 1, 0.3, 1) forwards;     }      @keyframes emojiPop {       0% {         transform: scale(0.85);       }       50% {         transform: scale(1.12);       }       100% {         transform: scale(1);       }     }      .emoji-pop {       animation: emojiPop 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);     }   </style>
+ </head>
+<body class="font-sans text-ink selection:bg-wine-soft selection:text-wine min-h-screen py-5 px-3 sm:py-12 sm:px-6">
+<!-- Canvas de confetes em JS puro -->
+<canvas id="confetti-canvas" class="fixed inset-0 pointer-events-none z-50 w-full h-full">
+</canvas>
+<!-- Container Principal do Currículo -->
+<main class="max-w-3xl mx-auto bg-white rounded-3xl border border-stone-200/80 shadow-[0_12px_40px_-15px_rgba(31,29,26,0.08)] overflow-hidden">
+<!-- Detalhe superior editorial em vinho -->
+<div class="h-1.5 w-full bg-gradient-to-r from-wine via-[#B8435F] to-wine">
+</div>
+<div class="p-5 sm:p-10 md:p-12 space-y-9 sm:space-y-12">
+<!-- 1. CABEÇALHO -->
+<header class="border-b border-stone-200/80 pb-7 sm:pb-10">
+<!-- Badge de status -->
+<div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-sage-soft border border-sage-border text-sage text-xs sm:text-sm font-medium mb-5">
+<span class="relative flex h-2.5 w-2.5">
+<span class="dot-pulse absolute inline-flex h-full w-full rounded-full bg-sage">
+</span>
+<span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-sage">
+</span>
+</span>           Disponível para entrevista presencial         </div>
+<h1 class="font-serif text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-ink leading-tight">           CAIO MELO         </h1>
+<p class="mt-2.5 text-lg sm:text-xl font-medium text-wine leading-snug">           Candidato à vaga de: Namorado <span class="text-muted font-normal">(Começando pelo primeiro date)</span>
+</p>
+<div class="mt-4 flex items-start sm:items-center gap-2 text-sm sm:text-base text-muted">
+<svg class="w-4 h-4 sm:w-5 sm:h-5 text-wine shrink-0 mt-0.5 sm:mt-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+<circle cx="12" cy="10" r="3"/>
+</svg>
+<span>Niterói, RJ — Disponível pra ir onde você estiver e pra viajar no fim de semana</span>
+</div>
+</header>
+<!-- 2. OBJETIVO & SOBRE MIM -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-7">
+<!-- Objetivo -->
+<div class="rounded-2xl bg-paper/80 border border-stone-200/70 p-5 sm:p-6">
+<div class="flex items-center gap-2.5 mb-3">
+<span class="inline-flex items-center justify-center w-8 h-8 rounded-xl bg-wine-soft text-wine">
+<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="12" cy="12" r="10"/>
+<circle cx="12" cy="12" r="6"/>
+<circle cx="12" cy="12" r="2"/>
+</svg>
+</span>
+<h2 class="font-serif text-xl font-semibold text-ink">Objetivo</h2>
+</div>
+<p class="text-sm sm:text-[15px] leading-relaxed text-stone-700">             Conquistar a vaga, começando por uma entrevista presencial — vulgo sairmos juntos — pra você ver ao vivo se eu passo no teste.           </p>
+</div>
+<!-- Sobre mim -->
+<div class="rounded-2xl bg-paper/80 border border-stone-200/70 p-5 sm:p-6">
+<div class="flex items-center gap-2.5 mb-3">
+<span class="inline-flex items-center justify-center w-8 h-8 rounded-xl bg-wine-soft text-wine">
+<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/>
+<circle cx="12" cy="7" r="4"/>
+</svg>
+</span>
+<h2 class="font-serif text-xl font-semibold text-ink">Sobre mim</h2>
+</div>
+<p class="text-sm sm:text-[15px] leading-relaxed text-stone-700">             24 anos, bem-humorado, boa companhia pra qualquer programa e com a rara habilidade de decidir onde a gente vai comer sem ficar no "tanto faz". Curto uma boa conversa, mando bem na cozinha e não sou de fazer joguinho.           </p>
+</div>
+</section>
+<!-- 3. O QUE EU SEI FAZER -->
+<section>
+<div class="flex items-center justify-between mb-5">
+<h2 class="font-serif text-2xl sm:text-3xl font-semibold text-ink">O que eu sei fazer</h2>
+<span class="text-xs uppercase tracking-widest text-muted font-medium hidden sm:inline">Competências</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
+<!-- Cozinha & Churrasco -->
+<article class="group rounded-2xl border border-stone-200/80 bg-white p-5 transition-all duration-300 hover:border-wine-border hover:shadow-md hover:-translate-y-0.5">
+<div class="w-10 h-10 rounded-xl bg-wine-soft text-wine flex items-center justify-center mb-4 transition-transform duration-300 group-hover:scale-105">
+<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/>
+</svg>
+</div>
+<h3 class="font-semibold text-base text-ink mb-1.5">Cozinha &amp; Churrasco</h3>
+<p class="text-sm leading-relaxed text-muted">               Faço hambúrguer artesanal do zero, pão de alho caseiro e garanto o churrasco no ponto certo.             </p>
+</article>
+<!-- Programação & Desenrolo Geral -->
+<article class="group rounded-2xl border border-stone-200/80 bg-white p-5 transition-all duration-300 hover:border-wine-border hover:shadow-md hover:-translate-y-0.5">
+<div class="w-10 h-10 rounded-xl bg-wine-soft text-wine flex items-center justify-center mb-4 transition-transform duration-300 group-hover:scale-105">
+<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<polyline points="16 18 22 12 16 6"/>
+<polyline points="8 6 2 12 8 18"/>
+</svg>
+</div>
+<h3 class="font-semibold text-base text-ink mb-1.5">Programação &amp; Desenrolo Geral</h3>
+<p class="text-sm leading-relaxed text-muted">               Faço Ciência da Computação e programo (nada de "menino da TI"), mas a verdade é que se me der 10 minutos de vídeo no YouTube eu aprendo a fazer ou consertar praticamente qualquer coisa.             </p>
+</article>
+<!-- Escolher o rolê -->
+<article class="group rounded-2xl border border-stone-200/80 bg-white p-5 transition-all duration-300 hover:border-wine-border hover:shadow-md hover:-translate-y-0.5">
+<div class="w-10 h-10 rounded-xl bg-wine-soft text-wine flex items-center justify-center mb-4 transition-transform duration-300 group-hover:scale-105">
+<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="12" cy="12" r="10"/>
+<polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>
+</svg>
+</div>
+<h3 class="font-semibold text-base text-ink mb-1.5">Escolher o rolê</h3>
+<p class="text-sm leading-relaxed text-muted">               Sempre tenho uma ideia boa de lugar pra ir — e um plano B se chover.             </p>
+</article>
+<!-- Fotógrafo nas horas vagas -->
+<article class="group rounded-2xl border border-stone-200/80 bg-white p-5 transition-all duration-300 hover:border-wine-border hover:shadow-md hover:-translate-y-0.5">
+<div class="w-10 h-10 rounded-xl bg-wine-soft text-wine flex items-center justify-center mb-4 transition-transform duration-300 group-hover:scale-105">
+<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/>
+<circle cx="12" cy="13" r="3"/>
+</svg>
+</div>
+<h3 class="font-semibold text-base text-ink mb-1.5">Fotógrafo nas horas vagas</h3>
+<p class="text-sm leading-relaxed text-muted">               Não sou muito bom em tirar foto, mas tenho paciência pra tirar 45 fotos se tu precisar.             </p>
+</article>
+</div>
+</section>
+<!-- 4. COMO EU SOU NO DIA A DIA -->
+<section>
+<div class="flex items-center justify-between mb-5">
+<h2 class="font-serif text-2xl sm:text-3xl font-semibold text-ink">Como eu sou no dia a dia</h2>
+<span class="text-xs uppercase tracking-widest text-muted font-medium hidden sm:inline">Perfil</span>
+</div>
+<ul class="divide-y divide-stone-200/70 border-y border-stone-200/70">
+<li class="py-4 sm:py-5 flex items-start gap-4">
+<span class="mt-0.5 inline-flex items-center justify-center w-9 h-9 rounded-full bg-paper border border-stone-200 text-wine shrink-0">
+<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/>
+</svg>
+</span>
+<div>
+<h3 class="font-semibold text-ink text-sm sm:text-base">Bom de ouvido</h3>
+<p class="text-sm text-muted leading-relaxed mt-0.5">                 Presto atenção nos detalhes e decoro o nome de todo mundo envolvido nas suas fofocas.               </p>
+</div>
+</li>
+<li class="py-4 sm:py-5 flex items-start gap-4">
+<span class="mt-0.5 inline-flex items-center justify-center w-9 h-9 rounded-full bg-paper border border-stone-200 text-wine shrink-0">
+<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/>
+</svg>
+</span>
+<div>
+<h3 class="font-semibold text-ink text-sm sm:text-base">Parceiro pra qualquer clima</h3>
+<p class="text-sm text-muted leading-relaxed mt-0.5">                 Topo tanto um barzinho, show ou jantar mais arrumado quanto ficar em casa de boa vendo série e comendo bem.               </p>
+</div>
+</li>
+<li class="py-4 sm:py-5 flex items-start gap-4">
+<span class="mt-0.5 inline-flex items-center justify-center w-9 h-9 rounded-full bg-paper border border-stone-200 text-wine shrink-0">
+<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="12" cy="12" r="10"/>
+<path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+<line x1="9" x2="9.01" y1="9" y2="9"/>
+<line x1="15" x2="15.01" y1="9" y2="9"/>
+</svg>
+</span>
+<div>
+<h3 class="font-semibold text-ink text-sm sm:text-base">Bom humor</h3>
+<p class="text-sm text-muted leading-relaxed mt-0.5">                 Especialista em melhorar dia ruim e garantir que o assunto não morra.               </p>
+</div>
+</li>
+<li class="py-4 sm:py-5 flex items-start gap-4">
+<span class="mt-0.5 inline-flex items-center justify-center w-9 h-9 rounded-full bg-paper border border-stone-200 text-wine shrink-0">
+<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/>
+</svg>
+</span>
+<div>
+<h3 class="font-semibold text-ink text-sm sm:text-base">Sem enrolação</h3>
+<p class="text-sm text-muted leading-relaxed mt-0.5">                 Respondo direito, não dou sumiço e falo o que penso.               </p>
+</div>
+</li>
+</ul>
+</section>
+<!-- 5. IDIOMAS -->
+<section id="idiomas-section">
+<div class="flex items-center justify-between mb-5">
+<h2 class="font-serif text-2xl sm:text-3xl font-semibold text-ink">Idiomas</h2>
+<span class="text-xs uppercase tracking-widest text-muted font-medium hidden sm:inline">Comunicação</span>
+</div>
+<div class="space-y-5 bg-paper/70 rounded-2xl border border-stone-200/70 p-5 sm:p-6">
+<!-- Português -->
+<div>
+<div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+<span class="font-semibold text-sm sm:text-base text-ink">Português</span>
+<span class="text-xs sm:text-sm text-muted">Nativo <strong class="text-wine ml-1">100%</strong>
+</span>
+</div>
+<div class="h-2 w-full bg-stone-200/80 rounded-full overflow-hidden">
+<div class="lang-bar-fill h-full bg-wine rounded-full" style="width: 0%;" data-target="100%">
+</div>
+</div>
+</div>
+<!-- Flerte leve e sarcasmo -->
+<div>
+<div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+<span class="font-semibold text-sm sm:text-base text-ink">Flerte leve e sarcasmo</span>
+<span class="text-xs sm:text-sm text-muted">Fluente <strong class="text-wine ml-1">95%</strong>
+</span>
+</div>
+<div class="h-2 w-full bg-stone-200/80 rounded-full overflow-hidden">
+<div class="lang-bar-fill h-full bg-wine rounded-full" style="width: 0%;" data-target="95%">
+</div>
+</div>
+</div>
+<!-- Entender "não é nada, não" -->
+<div>
+<div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+<span class="font-semibold text-sm sm:text-base text-ink">Entender "não é nada, não"</span>
+<span class="text-xs sm:text-sm text-muted">Intermediário, me esforçando pro avançado <strong class="text-wine ml-1">60%</strong>
+</span>
+</div>
+<div class="h-2 w-full bg-stone-200/80 rounded-full overflow-hidden">
+<div class="lang-bar-fill h-full bg-[#C5637A] rounded-full" style="width: 0%;" data-target="60%">
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. REFERÊNCIAS -->
+<section>
+<div class="flex items-center justify-between mb-5">
+<h2 class="font-serif text-2xl sm:text-3xl font-semibold text-ink">Referências</h2>
+<span class="text-xs uppercase tracking-widest text-muted font-medium hidden sm:inline">Depoimentos</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
+<!-- Minha mãe -->
+<blockquote class="rounded-2xl border border-stone-200/80 bg-paper/60 p-5 sm:p-6 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-1 text-amber-500 mb-3" aria-label="5 de 5 estrelas">
+<svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+<path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+</svg>
+<svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+<path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+</svg>
+<svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+<path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+</svg>
+<svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+<path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+</svg>
+<svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+<path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+</svg>
+</div>
+<p class="font-serif italic text-lg text-ink leading-snug">                 "Um príncipe, super educado e encantador"               </p>
+</div>
+<footer class="mt-4 pt-3 border-t border-stone-200/70">
+<p class="text-sm font-semibold text-ink">Minha mãe</p>
+<p class="text-xs text-muted italic">talvez um pouco suspeita pra falar</p>
+</footer>
+</blockquote>
+<!-- Meus amigos -->
+<blockquote class="rounded-2xl border border-stone-200/80 bg-paper/60 p-5 sm:p-6 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-1 text-amber-500 mb-3" aria-label="5 de 5 estrelas">
+<svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+<path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+</svg>
+<svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+<path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+</svg>
+<svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+<path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+</svg>
+<svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+<path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+</svg>
+<svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+<path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+</svg>
+</div>
+<p class="font-serif italic text-lg text-ink leading-snug">                 "O cara certo pra chamar pra comandar a churrasqueira"               </p>
+</div>
+<footer class="mt-4 pt-3 border-t border-stone-200/70">
+<p class="text-sm font-semibold text-ink">Meus amigos</p>
+<p class="text-xs text-muted">Avaliação verificada</p>
+</footer>
+</blockquote>
+</div>
+</section>
+<!-- 7. DISPONIBILIDADE & DECISÃO FINAL -->
+<section class="rounded-3xl bg-wine-soft/60 border border-wine-border/80 p-6 sm:p-8 text-center">
+<span class="inline-block text-xs uppercase tracking-widest font-semibold text-wine mb-2">           Disponibilidade         </span>
+<p class="mt-2.5 text-sm sm:text-base text-stone-700 max-w-lg mx-auto leading-relaxed">           Disponibilidade imediata pra entrevista presencial. Só escolher o dia que eu resolvo o resto.         </p>
+<h2 class="font-serif text-2xl sm:text-3xl font-bold text-ink">           E aí, passo pra próxima fase?         </h2>
+<!-- Arena dos botões interativos -->
+<div id="rh-arena" class="relative mt-7 flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4">
+<!-- Botão Principal -->
+<button             id="btn-approve"             type="button"             class="z-10 inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-2xl bg-wine text-white font-semibold text-sm sm:text-base shadow-md shadow-wine/20 hover:bg-wine-dark active:scale-[0.98] transition-all cursor-pointer w-full sm:w-auto"           >
+<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+<polyline points="22 4 12 14.01 9 11.01"/>
+</svg>             Aprovar candidato           </button>
+<!-- Botão de Recusa (abre modal chorando) -->
+<button             id="btn-reject"             type="button"             class="inline-flex items-center justify-center px-6 py-3.5 rounded-2xl bg-white border border-stone-300 text-muted font-medium text-sm hover:border-stone-400 hover:text-ink active:scale-[0.98] transition-all cursor-pointer w-full sm:w-auto"           >             Recusar o candidato           </button>
+</div>
+</section>
+</div>
+<!-- Rodapé discreto -->
+<footer class="bg-paper/80 border-t border-stone-200/70 px-6 py-4 text-center text-xs text-muted">       Currículo oficial • Caio Melo — Niterói, RJ     </footer>
+</main>
+<!-- 8. MODAL DE RECUSA (EMOJI CHORANDO) -->
+<div     id="reject-modal"     class="fixed inset-0 z-40 hidden items-center justify-center p-4 bg-ink/45 backdrop-blur-xs"     role="dialog"     aria-modal="true"     aria-labelledby="reject-modal-title"   >
+<div class="modal-animate relative w-full max-w-md bg-white rounded-3xl border border-stone-200 shadow-2xl p-6 sm:p-8 text-center">
+<!-- Botão Fechar -->
+<button         id="btn-close-reject"         type="button"         aria-label="Fechar janela"         class="absolute top-4 right-4 w-9 h-9 rounded-full bg-paper hover:bg-stone-200/70 text-muted flex items-center justify-center transition-colors cursor-pointer"       >
+<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<line x1="18" y1="6" x2="6" y2="18"/>
+<line x1="6" y1="6" x2="18" y2="18"/>
+</svg>
+</button>
+<!-- Emoji Chorando -->
+<div id="reject-emoji" class="text-6xl sm:text-7xl leading-none mb-4 select-none" aria-hidden="true">         😭       </div>
+<!-- Pergunta -->
+<h3 id="reject-modal-title" class="font-serif text-2xl sm:text-3xl font-bold text-ink">         Tem certeza?       </h3>
+<p id="reject-modal-subtitle" class="text-sm sm:text-base text-muted mt-2 leading-relaxed">         Dá uma segunda chance pro candidato, prometo que vale a pena!       </p>
+<!-- Ações do Modal de Recusa -->
+<div class="mt-6 flex flex-col gap-3">
+<button           id="btn-reconsider-approve"           type="button"           class="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-wine text-white font-semibold text-sm sm:text-base shadow-md shadow-wine/20 hover:bg-wine-dark active:scale-[0.98] transition-all cursor-pointer"         >           Pensando bem, vou aprovar         </button>
+<button           id="btn-confirm-reject"           type="button"           class="w-full inline-flex items-center justify-center px-5 py-2.5 rounded-2xl bg-transparent text-muted hover:text-ink hover:bg-paper font-medium text-xs sm:text-sm transition-colors cursor-pointer"         >           Tenho certeza mesmo         </button>
+</div>
+</div>
+</div>
+<!-- 9. MODAL DE APROVAÇÃO (DM DO INSTAGRAM) -->
+<div
+  id="approval-modal"
+  class="fixed inset-0 z-40 hidden items-center justify-center p-4 bg-ink/45 backdrop-blur-xs"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="approval-modal-title"
+>
+  <div class="modal-animate relative w-full max-w-lg max-h-[90vh] overflow-y-auto bg-white rounded-3xl border border-stone-200 shadow-2xl p-6 sm:p-8">
+    <button
+      id="btn-close-modal"
+      type="button"
+      aria-label="Fechar janela"
+      class="absolute top-4 right-4 w-9 h-9 rounded-full bg-paper hover:bg-stone-200/70 text-muted flex items-center justify-center transition-colors cursor-pointer"
+    >
+      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <line x1="18" y1="6" x2="6" y2="18"/>
+        <line x1="6" y1="6" x2="18" y2="18"/>
+      </svg>
+    </button>
+
+    <div class="text-center">
+      <div class="text-5xl leading-none mb-4" aria-hidden="true">🎉</div>
+      <h3 id="approval-modal-title" class="font-serif text-2xl sm:text-3xl font-bold text-ink">
+        Boa escolha! Vamos quando?
+      </h3>
+      <p class="text-sm sm:text-base text-muted mt-2 leading-relaxed">
+        Escolhe uma opção e já deixamos o primeiro date encaminhado.
+      </p>
+    </div>
+
+    <div class="mt-6 grid gap-3" role="group" aria-label="Escolha quando sair">
+      <button
+        type="button"
+        data-date-option="Neste fim de semana"
+        aria-pressed="false"
+        class="date-option w-full rounded-2xl border border-stone-200 bg-white px-4 py-3 text-left text-sm sm:text-base font-medium text-ink hover:border-wine hover:bg-wine-soft transition-colors cursor-pointer"
+      >
+        🗓️ Neste fim de semana
+      </button>
+      <button
+        type="button"
+        data-date-option="Semana que vem"
+        aria-pressed="false"
+        class="date-option w-full rounded-2xl border border-stone-200 bg-white px-4 py-3 text-left text-sm sm:text-base font-medium text-ink hover:border-wine hover:bg-wine-soft transition-colors cursor-pointer"
+      >
+        ✨ Semana que vem
+      </button>
+      <button
+        type="button"
+        data-date-option="Você escolhe o dia"
+        aria-pressed="false"
+        class="date-option w-full rounded-2xl border border-stone-200 bg-white px-4 py-3 text-left text-sm sm:text-base font-medium text-ink hover:border-wine hover:bg-wine-soft transition-colors cursor-pointer"
+      >
+        💌 Você escolhe o dia
+      </button>
+    </div>
+
+    <p
+      id="dm-message"
+      class="mt-5 rounded-2xl bg-paper p-4 text-sm leading-relaxed text-stone-700"
+      aria-live="polite"
+    >
+      Escolhe uma opção acima para preparar o convite.
+    </p>
+
+    <button
+      id="btn-copy-dm"
+      type="button"
+      disabled
+      class="mt-4 w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-wine text-white font-semibold text-sm sm:text-base shadow-md shadow-wine/20 hover:bg-wine-dark active:scale-[0.98] transition-all cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
+    >
+      <span id="copy-btn-text">Copiar convite pra mandar na DM</span>
+    </button>
+    <p id="copy-feedback" class="text-center text-xs sm:text-sm font-medium text-sage mt-3 opacity-0 transition-opacity duration-300" aria-live="polite">
+      Copiado! Agora é só colar lá na DM 💌
+    </p>
+  </div>
+</div>
+<script>     document.addEventListener('DOMContentLoaded', () => {       /* =========================================================          2. MODAL DE RECUSA (EMOJI CHORANDO + APELO BEM-HUMORADO)          ========================================================= */       const btnReject = document.getElementById('btn-reject');       const rejectModal = document.getElementById('reject-modal');       const btnCloseReject = document.getElementById('btn-close-reject');       const btnReconsiderApprove = document.getElementById('btn-reconsider-approve');       const btnConfirmReject = document.getElementById('btn-confirm-reject');       const rejectEmoji = document.getElementById('reject-emoji');       const rejectTitle = document.getElementById('reject-modal-title');       const rejectSubtitle = document.getElementById('reject-modal-subtitle');        const rejectStages = [         {           emoji: '😭',           title: 'Tem certeza?',           subtitle: 'Dá uma segunda chance pro candidato, prometo que vale a pena!',           confirmText: 'Tenho certeza mesmo',         },         {           emoji: '🥺😭',           title: 'Poxa, nem um hambúrguer artesanal?',           subtitle: 'Eu faço do zero com pão de alho caseiro e ainda escolho o rolê...',           confirmText: 'Ainda tenho certeza',         },         {           emoji: '😭😭',           title: 'Tem certeza absoluta? Eu tiro as 45 fotos!',           subtitle: 'Sem reclamar, procurando o melhor ângulo e repetindo quantas vezes precisar.',           confirmText: 'Continuo com certeza',         },         {           emoji: '🥹💔',           title: 'Última chance de mudar de ideia...',           subtitle: 'Se precisar de qualquer coisa, em 10 minutos de YouTube eu aprendo. Vai negar mesmo?',           confirmText: 'Acho que cliquei errado...',         },       ];       let rejectStageIndex = 0;        const renderRejectStage = (index) => {         const stage = rejectStages[index];         rejectEmoji.textContent = stage.emoji;         rejectTitle.textContent = stage.title;         rejectSubtitle.textContent = stage.subtitle;         btnConfirmReject.textContent = stage.confirmText;
+// Reaplica micro-animação no emoji
+         rejectEmoji.classList.remove('emoji-pop');         void rejectEmoji.offsetWidth;         rejectEmoji.classList.add('emoji-pop');       };        const openRejectModal = () => {         rejectStageIndex = 0;         renderRejectStage(0);         rejectModal.classList.remove('hidden');         rejectModal.classList.add('flex');         document.body.style.overflow = 'hidden';       };        const closeRejectModal = () => {         rejectModal.classList.add('hidden');         rejectModal.classList.remove('flex');         document.body.style.overflow = '';       };        btnReject.addEventListener('click', openRejectModal);       btnCloseReject.addEventListener('click', closeRejectModal);       rejectModal.addEventListener('click', (e) => {         if (e.target === rejectModal) closeRejectModal();       });        btnConfirmReject.addEventListener('click', () => {         if (rejectStageIndex < rejectStages.length - 1) {           rejectStageIndex++;           renderRejectStage(rejectStageIndex);         } else {
+// No último clique, volta pro apelo inicial com bom humor
+           rejectStageIndex = 1;           renderRejectStage(rejectStageIndex);         }       });        btnReconsiderApprove.addEventListener('click', () => {         closeRejectModal();         openModal();       });        /* =========================================================          3. CONFETES EM CANVAS JS PURO          ========================================================= */       const canvas = document.getElementById('confetti-canvas');       const ctx = canvas.getContext('2d');       let confettiParticles = [];       let animationFrameId = null;        const resizeCanvas = () => {         canvas.width = window.innerWidth;         canvas.height = window.innerHeight;       };       resizeCanvas();       window.addEventListener('resize', resizeCanvas);        const launchConfetti = () => {         const colors = ['#9F2B48', '#D4A373', '#3A7D5C', '#E6A4B4', '#F3D5DC'];         confettiParticles = [];          for (let i = 0; i < 95; i++) {           confettiParticles.push({             x: canvas.width / 2 + (Math.random() - 0.5) * 150,             y: canvas.height * 0.45,             vx: (Math.random() - 0.5) * 11,             vy: Math.random() * -11 - 4,             size: Math.random() * 6 + 4,             color: colors[Math.floor(Math.random() * colors.length)],             rotation: Math.random() * 360,             rotationSpeed: (Math.random() - 0.5) * 10,             opacity: 1,           });         }          if (animationFrameId) cancelAnimationFrame(animationFrameId);         renderConfetti();       };        const renderConfetti = () => {         ctx.clearRect(0, 0, canvas.width, canvas.height);         let activeCount = 0;          confettiParticles.forEach((p) => {           p.x += p.vx;           p.y += p.vy;           p.vy += 0.26;           p.vx *= 0.99;           p.rotation += p.rotationSpeed;           p.opacity -= 0.009;            if (p.opacity > 0 && p.y < canvas.height + 20) {             activeCount++;             ctx.save();             ctx.globalAlpha = Math.max(0, p.opacity);             ctx.translate(p.x, p.y);             ctx.rotate((p.rotation * Math.PI) / 180);             ctx.fillStyle = p.color;             ctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.6);             ctx.restore();           }         });          if (activeCount > 0) {           animationFrameId = requestAnimationFrame(renderConfetti);         } else {           ctx.clearRect(0, 0, canvas.width, canvas.height);         }       };        /* =========================================================          4. MODAL DE APROVAÇÃO & CÓPIA PARA DM DO INSTAGRAM          ========================================================= */       const btnApprove = document.getElementById('btn-approve');       const modal = document.getElementById('approval-modal');       const btnCloseModal = document.getElementById('btn-close-modal');       const dmMessage = document.getElementById('dm-message');       const btnCopyDm = document.getElementById('btn-copy-dm');       const copyBtnText = document.getElementById('copy-btn-text');       const copyFeedback = document.getElementById('copy-feedback');        const openModal = () => {         launchConfetti();         modal.classList.remove('hidden');         modal.classList.add('flex');         document.body.style.overflow = 'hidden';       };        const closeModal = () => {         modal.classList.add('hidden');         modal.classList.remove('flex');         document.body.style.overflow = '';       };        btnApprove.addEventListener('click', openModal);       btnCloseModal.addEventListener('click', closeModal);       modal.addEventListener('click', (e) => {         if (e.target === modal) closeModal();       });        btnCopyDm.addEventListener('click', () => {         const textToCopy = dmMessage.textContent.trim();         const tempTextarea = document.createElement('textarea');         tempTextarea.value = textToCopy;         tempTextarea.setAttribute('readonly', '');         tempTextarea.style.position = 'fixed';         tempTextarea.style.opacity = '0';         document.body.appendChild(tempTextarea);         tempTextarea.select();         tempTextarea.setSelectionRange(0, 99999);          try {           document.execCommand('copy');           copyBtnText.textContent = 'Copiado!';           btnCopyDm.classList.remove('bg-wine', 'hover:bg-wine-dark');           btnCopyDm.classList.add('bg-sage');           copyFeedback.classList.remove('opacity-0');            setTimeout(() => {             copyBtnText.textContent = 'Copiar mensagem pra mandar na DM do Instagram';             btnCopyDm.classList.remove('bg-sage');             btnCopyDm.classList.add('bg-wine', 'hover:bg-wine-dark');             copyFeedback.classList.add('opacity-0');           }, 3000);         } catch (err) {           copyBtnText.textContent = 'Selecione o texto acima para copiar';         } finally {           document.body.removeChild(tempTextarea);         }       });     });   </script>
+ </body>
+</html>
